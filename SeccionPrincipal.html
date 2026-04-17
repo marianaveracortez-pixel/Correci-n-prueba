@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sección Principal</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/SeccionPrincipal.css">
+</head>
+<body>
+
+    <header class="bg-dark text-white text-center py-4">
+        <h1>Datos a registrar</h1>
+        <p class="mb-0">Por favor responde.</p>
+    </header>
+
+    <main class="container my-5">
+        <section class="card shadow p-4 tarjeta-formulario">
+            <h2 class="mb-4 text-center titulo-formulario">Datos para retiro</h2>
+
+            <form action="#" method="get">
+
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre:</label>
+                    <input type="text" id="nombre" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo" class="form-label">Correo:</label>
+                    <input type="email" id="correo" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="telefono" class="form-label">Teléfono:</label>
+                    <input type="tel" id="telefono" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="cantidad" class="form-label">Cantidad de prendas:</label>
+                    <input type="number" id="cantidad" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="fecha" class="form-label">Fecha de retiro:</label>
+                    <input type="date" id="fecha" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="color" class="form-label">Color de la prenda:</label>
+                    <input type="color" id="color" class="form-control form-control-color" required>
+                </div>
+
+                <div class="form-check mb-3">
+                    <input type="checkbox" class="form-check-input" id="terminos" required>
+                    <label class="form-check-label" for="terminos">
+                        Confirmo los datos ingresados
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-secondary text-center py-3 pie-pagina">
+        Mariana Renata Vera Cortez
+    </footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+body{
+    background-color: #f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tarjeta-formulario{
+    max-width: 700px;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.titulo-formulario{
+    color: #333;
+    font-weight: bold;
+}
+
+.pie-pagina{
+    font-weight: bold;
+    color: black;
+}
